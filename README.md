@@ -1,22 +1,26 @@
 # Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
 
 ## AIM
-
-To sketch the given drawing with dimensions using fusion 360 tool.
+To create a fully constrained 2D sketch of the given mechanical component using Autodesk Fusion
+360 by applying the specified dimensions, geometric constraints, and dimensional relationships
+accurately. 
 
 ## REQUIREMENTS
 
-  1. Autodesk fusion 360
-  2. Windows 10
-  3. 16 GB of RAM (integrated graphics recommend 2 GB or more)
-  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
-  
+  * Processor: Intel Core i3 or above 
+* RAM: Minimum 4 GB 
+* Hard Disk: Minimum 10 GB free space 
+* Monitor: 14-inch or larger display 
+* Input Devices: Standard keyboard and 3-button mouse 
+Software: 
+* Operating System: Windows 10/11 (64-bit) or macOS 
+* Software: Autodesk Fusion 360 – Educational/Commercial License
 ## PROCEDURE
 
 Step 1: Create New Design and Set Units Launch Autodesk Fusion and
 open a new design. Check the Document Settings and set the units to
 mm. Select Create Sketch and choose the XY Plane. The sketch 
-environment with the origin is then displayed.
+environment with the origin is then displayed
 ![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
 
 Step 2: Draw Reference/Construction Lines Choose the Line Tool (L) and
@@ -31,7 +35,6 @@ mode and create two concentric circles at the origin having Ø40 mm and
 Ø66 mm. Draw an R6 mm circle on the inner circle and create a circular
 pattern of 6 instances about the origin. Trim the unwanted portions to
 obtain the required internal spline/cutout arrangement.
-
 ![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
 
 Step 4: Add the Main and Side Bosses Locate the upper boss at 65 mm above
